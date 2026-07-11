@@ -1,0 +1,25 @@
+{
+  "source_paper": {
+    "title": "Endeavors in the DualSPHysics code to evaluate heat transfer in nuclear systems",
+    "arxiv_id": "2108.07430v1",
+    "doi": "10.48550/arXiv.2108.07430",
+    "authors": [
+      "E. Mayoral-Villa",
+      "C. E. Alvarado-Rodriguez",
+      "F. Pahuamba-Valdez",
+      "J. Klapp",
+      "A. M. Gomez-Torres",
+      "E. Del Valle-Gallegos",
+      "A. Gomez-Villanueva"
+    ],
+    "published": "2021-08-17T04:01:00Z"
+  },
+  "extracted_parameters": {
+    "thermal_conductivity": null,
+    "specific_heat_capacity": null,
+    "density": null,
+    "melting_point": null,
+    "source_text_length": 1577
+  },
+  "verification": "no quantitative values present in abstract text; full paper body would need to be consulted for numeric data"
+}
